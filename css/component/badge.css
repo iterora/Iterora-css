@@ -1,0 +1,30 @@
+/*
+Example usage
+* <span class="badge" data-badge-status="warning">hi</span>
+*/
+.badge{
+    display: inline-block;
+    padding: var(--spacing-4) var(--spacing-8);
+    margin: var(--spacing-4) 0;
+    border-radius: var(--border-radius-6px);
+    font-weight: 500;
+    font-size: var(--font-12);
+}
+
+[data-badge-status] {
+    background: color-mix(in srgb, var(--badge-color), transparent 70%);
+    color: color-mix(in srgb, var(--badge-color), white 50%);
+    border: 1px solid color-mix(in srgb, var(--badge-color), transparent 50%);
+}
+
+[data-badge-status="warning"] {
+    --badge-color: var(--warning);
+}
+
+[data-badge-status="danger"] {
+    --badge-color: var(--danger);
+}
+
+[data-badge-status="success"] {
+    --badge-color: var(--success);
+}

@@ -1,0 +1,28 @@
+button{
+    color: inherit;
+    font-size: inherit;
+    font-weight: 400;
+}
+.btn{
+    cursor: pointer;
+    display: inline-block;
+
+    font-family: var(--font-style);
+    font-size: var(--font-16);
+    font-weight: 400;
+    text-align: center;
+
+    padding: var(--spacing-4) var(--spacing-12);
+    height: fit-content;
+
+    border-radius: var(--border-radius-3px);
+    border: 1px solid var(--border);
+
+}
+
+.btn--primary{
+    background-color: var(--primary);
+}
+.btn--secondary {
+    background-color: var(--bg-layer2);
+}

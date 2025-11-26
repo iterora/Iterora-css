@@ -1,0 +1,128 @@
+/* ========== WIDTH ========== */
+.w-full { width: 100%; }
+.w-75 { width: 75%; }
+.w-50 { width: 50%; }
+.w-25 { width: 25%; }
+
+/* ========== MARGIN ========== */
+/* format: m-{top/bottom/left/right}-{size} atau m{axis}-{size} */
+.m-auto { margin: auto; }
+.m-12 { margin: var(--spacing-12); }
+.m-16 { margin: var(--spacing-16); }
+.m-20 { margin: var(--spacing-20); }
+.mb-4 { margin-bottom: var(--spacing-4); }
+.mb-8 { margin-bottom: var(--spacing-8); }
+.mb-12 { margin-bottom: var(--spacing-12); }
+.mb-16 { margin-bottom: var(--spacing-16); }
+.mb-20 { margin-bottom: var(--spacing-20); }
+.mb-24 { margin-bottom: var(--spacing-24); }
+.mb-28 { margin-bottom: var(--spacing-28); }
+.mb-32 { margin-bottom: var(--spacing-32); }
+.mt-8 { margin-top: var(--spacing-8); }
+.mt-20 { margin-top: var(--spacing-20); }
+.my-8 { margin: var(--spacing-8) 0; }
+.my-12 { margin: var(--spacing-12) 0; }
+.my-20 { margin: var(--spacing-20) 0; }
+.my-28 { margin: var(--spacing-28) 0; }
+.mx-16 { margin-left: var(--spacing-16); margin-right: var(--spacing-16); }
+.mx-auto { margin-left: auto; margin-right: auto; }
+.mr-8 { margin-right: var(--spacing-8); }
+.ml-8 { margin-left: var(--spacing-8); }
+
+/* ========== PADDING ========== */
+.p-8y-16x { padding: var(--spacing-8) var(--spacing-16); }
+.p-12y-24x { padding: var(--spacing-12) var(--spacing-24); }
+.p-16y-24x { padding: var(--spacing-16) var(--spacing-24); }
+.py-8 { padding-top: var(--spacing-8); padding-bottom: var(--spacing-8); }
+.py-12 { padding-top: var(--spacing-12); padding-bottom: var(--spacing-12); }
+.py-16 { padding-top: var(--spacing-16); padding-bottom: var(--spacing-16); }
+.py-20 { padding-top: var(--spacing-20); padding-bottom: var(--spacing-20); }
+.py-24 { padding-top: var(--spacing-24); padding-bottom: var(--spacing-24); }
+.py-32 { padding-top: var(--spacing-32); padding-bottom: var(--spacing-32); }
+.px-16 { padding-left: var(--spacing-16); padding-right: var(--spacing-16); }
+.p-16{padding: var(--spacing-16)}
+.p-20{padding: var(--spacing-20)}
+.p-24{padding: var(--spacing-24)}
+.p-28{padding: var(--spacing-28)}
+
+/* ========== DISPLAY ========== */
+.d-flex { display: flex; }
+.d-block { display: block; }
+.d-inline-block { display: inline-block; }
+
+/* ========== FLEX UTILITY ========== */
+.align-center { align-items: center; }
+.align-justify-between { justify-content: space-between; }
+.align-justify-center { justify-content: center; }
+
+/* ========== FONT SIZE ========== */
+.fs-48 { font-size: var(--font-48); }
+.fs-40 { font-size: var(--font-40); }
+.fs-32 { font-size: var(--font-32); }
+.fs-28 { font-size: var(--font-28); }
+.fs-20 { font-size: var(--font-20); }
+.fs-16 { font-size: var(--font-16); }
+.fs-14 { font-size: 14px; }
+.fs-12 { font-size: var(--font-12); }
+
+/* ========== FONT WEIGHT ========== */
+.fw-bold { font-weight: bold; }
+.fw-light { font-weight: 300; }
+.fw-400 { font-weight: 400; }
+.fw-500 { font-weight: 500; }
+
+/* ========== TEXT ALIGNMENT ========== */
+.text-align-center { text-align: center; }
+.text-align-left { text-align: left; }
+.text-align-right { text-align: right; }
+
+/* ========== COLOR ========== */
+.color-muted{color: var(--text-muted);}
+.color-danger{color: var(--danger);}
+.color-info{color: var(--info);}
+.color-success{color: var(--success);}
+.color-warning{color: var(--warning);}
+
+/* ========== SHADOW ========== */
+.shadow {
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
+    rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+}
+
+/* ========== BACKGROUND ========== */
+.bg-primary { background-color: var(--primary); }
+.bg-primary-70 { background-color: color-mix(in srgb, var(--primary), transparent 70%); }
+.bg-layer1 { background-color: var(--bg-layer1); }
+.bg-layer2 { background-color: var(--bg-layer2); }
+.bg-success {background-color: var(--success)}
+.bg-danger {background-color: var(--danger)}
+
+/* ========== BORDER ========== */
+.border { border: 1px solid var(--border); }
+.rounded { border-radius: var(--border-radius-6px); }
+
+/* ========== WIDTH / HEIGHT UTILITY TAMBAHAN ========== */
+.h-full { height: 100%; }
+.min-h-screen { min-height: 100vh; }
+
+/* ========== FLEX DIRECTION ========== */
+.flex-col { flex-direction: column; }
+.flex-row { flex-direction: row; }
+
+/* ========== GAP ========== */
+.gap-4 { gap: 1rem; }
+.gap-8 { gap: 2rem; }
+
+/* ========== OPACITY ========== */
+.opacity-50 { opacity: 0.5; }
+.opacity-70 { opacity: 0.7; }
+
+/* ========== BORDER ========== */
+.br-round{
+    border-radius: var(--border-radius-6px);
+}
+.border{border: 1px solid var(--border);}
+
+/* ========== POSITION ========== */
+.pos-absolute{position: absolute}
+.pos-relative{position: relative}
